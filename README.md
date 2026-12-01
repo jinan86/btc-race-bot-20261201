@@ -21,8 +21,8 @@ Slow EMA trend-following with a momentum gate, written from scratch for this rac
 
 Dev window (24h, 1,440 bars) via the kit's `grade-local`:
 
-- **Net PnL: +$34.07** (3,407,000 micro-USDC approx. — see grade output for the exact figure)
-- Trades: 2 (one round trip), max drawdown: 0.98%
+- **Net PnL: +33.659665 USDC** (return 3.37%; exact figure from `grade-local`)
+- Trades: 2 (one round trip, win rate 1.0), max drawdown: 1.01%, fees: 0.81 USDC; net PnL at 2x fees: +32.83 USDC
 
 ## Files
 
